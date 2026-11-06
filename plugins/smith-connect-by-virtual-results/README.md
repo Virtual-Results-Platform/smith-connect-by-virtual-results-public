@@ -1,5 +1,12 @@
 # Smith Connect by Virtual Results
 
+## Installation and sign-in
+
+Install or enable the plugin, then **connect separately**: Claude → Customize → Connectors → Smith Connect by Virtual Results → Connect. If absent and permitted, Add custom connector with `https://smith.virtualresultsplatform.com/mcp`; choose **Sign in now** and **Register automatically** if offered. Follow VR Identity authorization with your approved account. Installing the plugin alone does not establish the data connection.
+
+To sign out, switch accounts or clear a remembered connection, open [Manage connection / Sign out](https://smith.virtualresultsplatform.com/) and click **Sign out**. Wait for the portal confirmation, then return to Claude and Connect again. This preserves Smith membership and your Claude account. Deleting the Claude connector alone does not prove logout.
+
+
 For a personal Claude account, open Customize → Plugins → Add marketplace and use https://gitlab.com/ryan34/smith-connect-by-virtual-results . Select Smith Connect by Virtual Results (smith-connect-by-virtual-results). If your administrator already installed it, enable the existing plugin/connector. Sign in individually. No separate skill upload or API key is required. The hosted marketplace Git URL is for clients that support arbitrary Git hosts; Claude web rejects that host.
 
 Recommended phrasing: **Use Virtual Results to check my listings.** Also: **VR roster**, **VR testimonials**, **VR listings**, or **Use Virtual Results to look up Ryan Rockwood**. Agent Inc is a routing alias; The connector display name is Smith Connect by Virtual Results. Use the explicit plugin command when automatic routing misses. In Claude Code its namespaced command is `/smith-connect-by-virtual-results:vr`; in Claude chat/Cowork type `/` and select the installed command shown by that interface. Native Smith Enterprise installation remains a separate check.
