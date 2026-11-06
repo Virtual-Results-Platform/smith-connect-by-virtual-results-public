@@ -24,3 +24,5 @@ Personal Add marketplace accepts public gitlab.com repositories; organization Gi
 Naming follows Anthropic’s recommendation: the marketplace entry and plugin manifest use the same kebab-case identifier. There are no personal/Enterprise suffixes.
 
 References: [Plugin naming](https://code.claude.com/docs/en/plugin-marketplaces#keep-the-entry-name-and-the-manifest-name-the-same), [personal installation](https://support.claude.com/en/articles/13837440-use-plugins-in-claude), [organization distribution](https://support.claude.com/en/articles/13837433-manage-plugins-for-your-organization).
+
+Claude Code: `/plugin marketplace add https://gitlab.com/ryan34/smith-connect-by-virtual-results.git`, then `/plugin install smith-connect-by-virtual-results@smith-connect-by-virtual-results`.
