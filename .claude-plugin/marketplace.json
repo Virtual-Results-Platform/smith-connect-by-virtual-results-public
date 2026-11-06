@@ -1,0 +1,13 @@
+{
+  "name": "virtual-results",
+  "owner": {
+    "name": "Virtual Results"
+  },
+  "plugins": [
+    {
+      "name": "smith-connect-by-virtual-results",
+      "source": "./plugins/smith-connect-by-virtual-results",
+      "description": "Smith Connect by Virtual Results: roster, active listings, testimonials and confirmed administration."
+    }
+  ]
+}

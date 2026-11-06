@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "smith-connect-by-virtual-results": {
+      "type": "http",
+      "url": "https://smith.virtualresultsplatform.com/mcp"
+    }
+  }
+}

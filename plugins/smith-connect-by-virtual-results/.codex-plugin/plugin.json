@@ -1,0 +1,22 @@
+{
+  "name": "smith-connect-by-virtual-results",
+  "version": "1.0.0",
+  "description": "Smith Connect by Virtual Results: Smith roster, active listings, testimonials and confirmed user administration.",
+  "author": {
+    "name": "Virtual Results"
+  },
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "Smith Connect by Virtual Results",
+    "shortDescription": "Smith roster, listings, testimonials and admin access.",
+    "developerName": "Virtual Results",
+    "category": "Productivity",
+    "capabilities": [],
+    "defaultPrompt": [
+      "Use Virtual Results to show the Smith roster.",
+      "VR listings: show the highest-priced active listing.",
+      "VR testimonials from the last seven days."
+    ]
+  }
+}
